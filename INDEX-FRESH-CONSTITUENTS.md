@@ -1,100 +1,133 @@
-# Fresh constituents of the 7 indices (M17)
+# Fresh constituents of the 9 indices
 
-> **Disclaimer: this is a study, not a recommendation.** These pages are a personal, educational study of how published index methodologies (NSE Indices Ltd) can be rebuilt from public data. Nothing here is investment advice, research, an offer or a solicitation to buy, sell or hold any security, and it should not be relied on for any investment decision. The numbers are computed from public data with approximations and may be wrong, incomplete or out of date (see the caveats on each page). The lists are **not** the official constituents of any index and are not endorsed by, or affiliated with, NSE Indices Ltd or any company named. Past performance does not indicate future results. Do your own research or consult a qualified adviser.
+> **Disclaimer: this is a study, not a recommendation.** These pages are a personal, educational study of how published index methodologies (NSE Indices Ltd, BSE Index Services) can be rebuilt from public data. Nothing here is investment advice, research, an offer or a solicitation to buy, sell or hold any security, and it should not be relied on for any investment decision. The numbers are computed from public data with approximations and may be wrong, incomplete or out of date (see the caveats on each page). The lists are **not** the official constituents of any index and are not endorsed by, or affiliated with, NSE Indices Ltd, BSE Index Services or any company named. Past performance does not indicate future results. Do your own research or consult a qualified adviser.
 
 
-Fresh build as of **2026-11-23**: no buffer, no previous list as input, every stock judged on its rank only; universe = today's Nifty 500 (Capital Markets: the curated candidates in it). Results come from `derived/indices/<index>_fresh_<date>.parquet`. Inputs: NSE bhavcopy prices, NSE shareholding (free float = 1 - promoter %), NSE annual results to FY2023-24 and screener.in for FY2024-25/26 (see INDEX-REPLICA-REPORT for the caveats). Rules: `Method_NIFTY_Equity_Indices.pdf`, November 2026 edition.
+Fresh build as of **2026-11-23**: no buffer, no previous list as input, every stock judged on its rank only; universe = today's Nifty 500 (Capital Markets: the curated candidates in it; Midcap150 Momentum 50: today's Nifty Midcap 150; BSE Enhanced Value: today's BSE LargeMidCap, matched to NSE by ISIN, with NSE prices). Results come from `derived/indices/<index>_fresh_<date>.parquet`. Inputs: NSE bhavcopy prices, NSE shareholding (free float = 1 - promoter %), NSE annual results to FY2023-24 and screener.in for FY2024-25/26 (see INDEX-REPLICA-REPORT for the caveats). Rules: `Method_NIFTY_Equity_Indices.pdf`, November 2026 edition (NSE) and `BSE_Factor_Indices_Methodology.pdf`, August 2026 edition (BSE).
 
 ## Overlap between the fresh lists
 
-320 index slots are held by 223 distinct stocks.
+400 index slots are held by 243 distinct stocks.
 
 | In this many indices | Stocks |
 |---|---|
-| 4 | 2 |
-| 3 | 19 |
-| 2 | 53 |
-| 1 | 149 |
+| 5 | 2 |
+| 4 | 12 |
+| 3 | 21 |
+| 2 | 71 |
+| 1 | 137 |
 
 
 Stocks in two or more indices:
 
 | Stock | Indices | Which |
 |---|---|---|
-| MAHABANK | 4 | Nifty Alpha 50, Nifty High Beta 50, Nifty500 Momentum 50, Nifty500 Value 50 |
-| MCX | 4 | Nifty Alpha 50, Nifty Capital Markets, Nifty500 Momentum 50, Nifty500 Quality 50 |
+| MAHABANK | 5 | Nifty Alpha 50, Nifty High Beta 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50, Nifty500 Value 50 |
+| MCX | 5 | Nifty Alpha 50, Nifty Capital Markets, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50, Nifty500 Quality 50 |
+| AUROPHARMA | 4 | Nifty Alpha 50, Nifty Low Volatility 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| BANKINDIA | 4 | BSE Enhanced Value Index, Nifty High Beta 50, Nifty Midcap150 Momentum 50, Nifty500 Value 50 |
+| COALINDIA | 4 | BSE Enhanced Value Index, Nifty Low Volatility 50, Nifty500 Quality 50, Nifty500 Value 50 |
+| FEDERALBNK | 4 | Nifty Alpha 50, Nifty Low Volatility 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| GROWW | 4 | Nifty Alpha 50, Nifty Capital Markets, Nifty High Beta 50, Nifty Midcap150 Momentum 50 |
+| INDHOTEL | 4 | Nifty High Beta 50, Nifty Low Volatility 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| KALYANKJIL | 4 | Nifty Alpha 50, Nifty High Beta 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| LICI | 4 | BSE Enhanced Value Index, Nifty Low Volatility 50, Nifty500 Quality 50, Nifty500 Value 50 |
+| MOTILALOFS | 4 | Nifty Alpha 50, Nifty Capital Markets, Nifty High Beta 50, Nifty Midcap150 Momentum 50 |
+| PAYTM | 4 | Nifty Alpha 50, Nifty High Beta 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| TMPV | 4 | BSE Enhanced Value Index, Nifty High Beta 50, Nifty500 Quality 50, Nifty500 Value 50 |
+| UNIONBANK | 4 | BSE Enhanced Value Index, Nifty Alpha 50, Nifty High Beta 50, Nifty500 Value 50 |
 | ANGELONE | 3 | Nifty Capital Markets, Nifty High Beta 50, Nifty500 Value 50 |
-| AUROPHARMA | 3 | Nifty Alpha 50, Nifty Low Volatility 50, Nifty500 Momentum 50 |
+| BPCL | 3 | BSE Enhanced Value Index, Nifty High Beta 50, Nifty500 Value 50 |
 | BSE | 3 | Nifty Alpha 50, Nifty Capital Markets, Nifty500 Quality 50 |
-| COALINDIA | 3 | Nifty Low Volatility 50, Nifty500 Quality 50, Nifty500 Value 50 |
 | DIVISLAB | 3 | Nifty Alpha 50, Nifty Low Volatility 50, Nifty500 Momentum 50 |
-| FEDERALBNK | 3 | Nifty Alpha 50, Nifty Low Volatility 50, Nifty500 Momentum 50 |
-| GROWW | 3 | Nifty Alpha 50, Nifty Capital Markets, Nifty High Beta 50 |
+| GAIL | 3 | BSE Enhanced Value Index, Nifty Low Volatility 50, Nifty500 Value 50 |
 | HDFCAMC | 3 | Nifty Capital Markets, Nifty High Beta 50, Nifty500 Quality 50 |
 | HDFCBANK | 3 | Nifty High Beta 50, Nifty Low Volatility 50, Nifty500 Value 50 |
 | HINDCOPPER | 3 | Nifty Alpha 50, Nifty High Beta 50, Nifty500 Quality 50 |
-| INDHOTEL | 3 | Nifty High Beta 50, Nifty Low Volatility 50, Nifty500 Momentum 50 |
-| KALYANKJIL | 3 | Nifty Alpha 50, Nifty High Beta 50, Nifty500 Momentum 50 |
-| LICI | 3 | Nifty Low Volatility 50, Nifty500 Quality 50, Nifty500 Value 50 |
-| MOTILALOFS | 3 | Nifty Alpha 50, Nifty Capital Markets, Nifty High Beta 50 |
+| HINDPETRO | 3 | BSE Enhanced Value Index, Nifty High Beta 50, Nifty500 Value 50 |
+| INDIANB | 3 | Nifty High Beta 50, Nifty Midcap150 Momentum 50, Nifty500 Value 50 |
+| LAURUSLABS | 3 | Nifty Alpha 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| LENSKART | 3 | Nifty Alpha 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| LICHSGFIN | 3 | BSE Enhanced Value Index, Nifty Midcap150 Momentum 50, Nifty500 Value 50 |
+| MARICO | 3 | Nifty Low Volatility 50, Nifty Midcap150 Momentum 50, Nifty500 Quality 50 |
 | NAM-INDIA | 3 | Nifty Capital Markets, Nifty High Beta 50, Nifty500 Quality 50 |
-| PAYTM | 3 | Nifty Alpha 50, Nifty High Beta 50, Nifty500 Momentum 50 |
-| TMPV | 3 | Nifty High Beta 50, Nifty500 Quality 50, Nifty500 Value 50 |
-| UNIONBANK | 3 | Nifty Alpha 50, Nifty High Beta 50, Nifty500 Value 50 |
+| ONGC | 3 | BSE Enhanced Value Index, Nifty Low Volatility 50, Nifty500 Value 50 |
+| PFC | 3 | BSE Enhanced Value Index, Nifty500 Quality 50, Nifty500 Value 50 |
+| PHOENIXLTD | 3 | Nifty Alpha 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| PNB | 3 | BSE Enhanced Value Index, Nifty500 Momentum 50, Nifty500 Value 50 |
+| RADICO | 3 | Nifty Alpha 50, Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
 | VEDL | 3 | Nifty Alpha 50, Nifty500 Quality 50, Nifty500 Value 50 |
 | 360ONE | 2 | Nifty Capital Markets, Nifty High Beta 50 |
+| ABCAPITAL | 2 | Nifty High Beta 50, Nifty Midcap150 Momentum 50 |
 | ABSLAMC | 2 | Nifty Capital Markets, Nifty500 Quality 50 |
 | ACUTAAS | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | ADANIENSOL | 2 | Nifty Alpha 50, Nifty High Beta 50 |
 | ADANIGREEN | 2 | Nifty Alpha 50, Nifty High Beta 50 |
 | AEGISLOG | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
+| AJANTPHARM | 2 | Nifty Midcap150 Momentum 50, Nifty500 Quality 50 |
+| ANTHEM | 2 | Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| APARINDS | 2 | Nifty Alpha 50, Nifty Midcap150 Momentum 50 |
+| APOLLOTYRE | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | ATHERENERG | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | BANDHANBNK | 2 | Nifty High Beta 50, Nifty500 Value 50 |
-| BANKINDIA | 2 | Nifty High Beta 50, Nifty500 Value 50 |
+| BANKBARODA | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | BEL | 2 | Nifty Low Volatility 50, Nifty500 Quality 50 |
+| BHEL | 2 | Nifty Alpha 50, Nifty Midcap150 Momentum 50 |
 | BOSCHLTD | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
-| BPCL | 2 | Nifty High Beta 50, Nifty500 Value 50 |
 | BRITANNIA | 2 | Nifty Low Volatility 50, Nifty500 Quality 50 |
 | CAMS | 2 | Nifty Capital Markets, Nifty500 Quality 50 |
+| CANBK | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | CDSL | 2 | Nifty Capital Markets, Nifty High Beta 50 |
+| COFORGE | 2 | Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
 | CPPLUS | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | CUPID | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | DIXON | 2 | Nifty High Beta 50, Nifty500 Quality 50 |
 | ETERNAL | 2 | Nifty High Beta 50, Nifty500 Momentum 50 |
-| GAIL | 2 | Nifty Low Volatility 50, Nifty500 Value 50 |
+| FLUOROCHEM | 2 | Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
 | GLAND | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
-| HINDPETRO | 2 | Nifty High Beta 50, Nifty500 Value 50 |
+| GLAXO | 2 | Nifty Midcap150 Momentum 50, Nifty500 Quality 50 |
+| GLENMARK | 2 | Nifty Alpha 50, Nifty Midcap150 Momentum 50 |
+| GVT&D | 2 | Nifty Alpha 50, Nifty Midcap150 Momentum 50 |
+| HINDALCO | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
+| HUDCO | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | IEX | 2 | Nifty Capital Markets, Nifty500 Quality 50 |
-| INDIANB | 2 | Nifty High Beta 50, Nifty500 Value 50 |
+| INDUSINDBK | 2 | Nifty High Beta 50, Nifty Midcap150 Momentum 50 |
+| IOC | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | KARURVYSYA | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | KOTAKBANK | 2 | Nifty Low Volatility 50, Nifty500 Momentum 50 |
-| LAURUSLABS | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
-| LENSKART | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
+| LODHA | 2 | Nifty High Beta 50, Nifty Midcap150 Momentum 50 |
 | LT | 2 | Nifty High Beta 50, Nifty Low Volatility 50 |
 | M&MFIN | 2 | Nifty High Beta 50, Nifty500 Value 50 |
-| MARICO | 2 | Nifty Low Volatility 50, Nifty500 Quality 50 |
 | MAZDOCK | 2 | Nifty High Beta 50, Nifty500 Quality 50 |
 | MOTHERSON | 2 | Nifty Alpha 50, Nifty High Beta 50 |
 | MUTHOOTFIN | 2 | Nifty High Beta 50, Nifty500 Quality 50 |
 | NATIONALUM | 2 | Nifty500 Quality 50, Nifty500 Value 50 |
 | NAVINFLUOR | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | NESTLEIND | 2 | Nifty Low Volatility 50, Nifty500 Quality 50 |
+| NLCINDIA | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
+| NMDC | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | NTPC | 2 | Nifty Low Volatility 50, Nifty500 Value 50 |
 | NUVAMA | 2 | Nifty Capital Markets, Nifty500 Value 50 |
-| ONGC | 2 | Nifty Low Volatility 50, Nifty500 Value 50 |
-| PFC | 2 | Nifty500 Quality 50, Nifty500 Value 50 |
-| PHOENIXLTD | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
-| PNB | 2 | Nifty500 Momentum 50, Nifty500 Value 50 |
-| RADICO | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
+| NYKAA | 2 | Nifty Midcap150 Momentum 50, Nifty500 Momentum 50 |
+| OFSS | 2 | Nifty Midcap150 Momentum 50, Nifty500 Quality 50 |
+| OIL | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
+| PERSISTENT | 2 | Nifty Midcap150 Momentum 50, Nifty500 Quality 50 |
+| PETRONET | 2 | Nifty Midcap150 Momentum 50, Nifty500 Value 50 |
+| RECLTD | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
+| SAIL | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | SAILIFE | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | SBIN | 2 | Nifty Low Volatility 50, Nifty500 Value 50 |
 | SONACOMS | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | SUZLON | 2 | Nifty High Beta 50, Nifty500 Quality 50 |
 | SYRMA | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
+| TATASTEEL | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | TMCV | 2 | Nifty Alpha 50, Nifty High Beta 50 |
 | TVSMOTOR | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
 | ULTRACEMCO | 2 | Nifty High Beta 50, Nifty Low Volatility 50 |
+| UNITDSPR | 2 | Nifty Low Volatility 50, Nifty Midcap150 Momentum 50 |
+| UPL | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 | WELCORP | 2 | Nifty Alpha 50, Nifty500 Momentum 50 |
+| YESBANK | 2 | BSE Enhanced Value Index, Nifty500 Value 50 |
 
 ## Nifty High Beta 50
 
@@ -478,3 +511,101 @@ Data as of **2026-11-23**; 20 stocks eligible; 20 selected; 17 are also in NSE's
 | 18 | CHOICEIN **(fresh entrant)** | Choice International Ltd. | Stockbroking & Allied; free-float cap 7772 cr, rank 18 |
 | 19 | ABSLAMC | Aditya Birla Sun Life AMC Ltd. | Asset Management Company; free-float cap 7515 cr, rank 19 |
 | 20 | JMFINANCIL **(fresh entrant)** | JM Financial Ltd. | Other Capital Market related Services; free-float cap 4946 cr, rank 20 |
+
+## Nifty Midcap150 Momentum 50
+
+**Universe:** Nifty Midcap 150. **Exclusions:** listed < 1 year; circuit hits >= 20% of 6-month days for stocks without F&O contracts only; no pledge or turnover filters. **Score:** as Momentum 50: MR6 = 6-month return / sigma, MR12 = 12-month return / sigma, each z-scored over the eligible universe; weighted z = 0.5 z(MR12) + 0.5 z(MR6); score = 1 + z if z >= 0 else 1/(1 - z). **Select:** the 50 highest scores (NSE methodology section 19).
+
+Data as of **2026-11-23**; 146 stocks eligible; 50 selected; 20 are also in NSE's current list.
+
+| Rank | Stock | Company | Why selected |
+|---|---|---|---|
+| 1 | LAURUSLABS | Laurus Labs Ltd. | R6 74.1%, R12 129.9%, sigma 32.4%: MR6 2.28, MR12 4.00, z 4.30, score 5.30 |
+| 2 | LENSKART **(fresh entrant)** | Lenskart Solutions Ltd. | R6 36.4%, R12 74.1%, sigma 34.2%: MR6 1.06, MR12 2.17, z 2.18, score 3.18 |
+| 3 | AUROPHARMA | Aurobindo Pharma Ltd. | R6 25.9%, R12 46.4%, sigma 26.4%: MR6 0.98, MR12 1.76, z 1.86, score 2.86 |
+| 4 | NYKAA | FSN E-Commerce Ventures Ltd. | R6 36.1%, R12 33.6%, sigma 27.4%: MR6 1.32, MR12 1.22, z 1.80, score 2.80 |
+| 5 | ANTHEM **(fresh entrant)** | Anthem Biosciences Ltd. | R6 26.0%, R12 50.8%, sigma 29.0%: MR6 0.90, MR12 1.75, z 1.79, score 2.79 |
+| 6 | FLUOROCHEM **(fresh entrant)** | Gujarat Fluorochemicals Ltd. | R6 34.9%, R12 43.0%, sigma 31.4%: MR6 1.11, MR12 1.37, z 1.73, score 2.73 |
+| 7 | INDHOTEL **(fresh entrant)** | Indian Hotels Co. Ltd. | R6 38.5%, R12 21.7%, sigma 25.7%: MR6 1.50, MR12 0.85, z 1.72, score 2.72 |
+| 8 | KALYANKJIL **(fresh entrant)** | Kalyan Jewellers India Ltd. | R6 83.9%, R12 29.2%, sigma 50.3%: MR6 1.67, MR12 0.58, z 1.69, score 2.69 |
+| 9 | FEDERALBNK | Federal Bank Ltd. | R6 24.5%, R12 39.5%, sigma 26.4%: MR6 0.93, MR12 1.50, z 1.66, score 2.66 |
+| 10 | MAHABANK | Bank of Maharashtra | R6 23.1%, R12 66.6%, sigma 36.5%: MR6 0.63, MR12 1.82, z 1.62, score 2.62 |
+| 11 | MCX | Multi Commodity Exchange of India  | R6 21.2%, R12 77.8%, sigma 40.8%: MR6 0.52, MR12 1.90, z 1.57, score 2.57 |
+| 12 | RADICO | Radico Khaitan Ltd | R6 31.8%, R12 44.5%, sigma 33.7%: MR6 0.94, MR12 1.32, z 1.56, score 2.56 |
+| 13 | PHOENIXLTD **(fresh entrant)** | Phoenix Mills Ltd. | R6 28.5%, R12 31.1%, sigma 27.7%: MR6 1.03, MR12 1.12, z 1.51, score 2.51 |
+| 14 | PAYTM | One 97 Communications Ltd. | R6 54.7%, R12 31.0%, sigma 41.7%: MR6 1.31, MR12 0.74, z 1.50, score 2.50 |
+| 15 | GLENMARK | Glenmark Pharmaceuticals Ltd. | R6 16.8%, R12 36.5%, sigma 28.4%: MR6 0.59, MR12 1.29, z 1.25, score 2.25 |
+| 16 | MARICO | Marico Ltd. | R6 11.9%, R12 28.2%, sigma 21.4%: MR6 0.56, MR12 1.32, z 1.24, score 2.24 |
+| 17 | COFORGE **(fresh entrant)** | Coforge Ltd. | R6 50.7%, R12 12.2%, sigma 39.1%: MR6 1.30, MR12 0.31, z 1.23, score 2.23 |
+| 18 | JSWINFRA **(fresh entrant)** | JSW Infrastructure Ltd. | R6 28.4%, R12 30.8%, sigma 34.0%: MR6 0.83, MR12 0.90, z 1.21, score 2.21 |
+| 19 | MOTILALOFS **(fresh entrant)** | Motilal Oswal Financial Services L | R6 40.4%, R12 28.7%, sigma 41.2%: MR6 0.98, MR12 0.70, z 1.20, score 2.20 |
+| 20 | IPCALAB **(fresh entrant)** | Ipca Laboratories Ltd. | R6 19.1%, R12 25.0%, sigma 27.2%: MR6 0.70, MR12 0.92, z 1.12, score 2.12 |
+| 21 | MEDANTA **(fresh entrant)** | Global Health Ltd. | R6 26.2%, R12 20.4%, sigma 30.0%: MR6 0.87, MR12 0.68, z 1.11, score 2.11 |
+| 22 | AJANTPHARM | Ajanta Pharmaceuticals Ltd. | R6 13.0%, R12 29.3%, sigma 25.9%: MR6 0.50, MR12 1.13, z 1.08, score 2.08 |
+| 23 | PETRONET **(fresh entrant)** | Petronet LNG Ltd. | R6 20.3%, R12 19.9%, sigma 30.8%: MR6 0.66, MR12 0.65, z 0.91, score 1.91 |
+| 24 | GROWW **(fresh entrant)** | Billionbrains Garage Ventures Ltd. | R6 17.1%, R12 36.2%, sigma 41.3%: MR6 0.41, MR12 0.88, z 0.86, score 1.86 |
+| 25 | APARINDS | Apar Industries Ltd. | R6 8.1%, R12 54.9%, sigma 47.7%: MR6 0.17, MR12 1.15, z 0.83, score 1.83 |
+| 26 | GLAXO **(fresh entrant)** | Glaxosmithkline Pharmaceuticals Lt | R6 22.2%, R12 5.1%, sigma 27.2%: MR6 0.82, MR12 0.19, z 0.76, score 1.76 |
+| 27 | LODHA **(fresh entrant)** | Lodha Developers Ltd. | R6 29.9%, R12 6.2%, sigma 40.7%: MR6 0.74, MR12 0.15, z 0.67, score 1.67 |
+| 28 | BHEL | Bharat Heavy Electricals Ltd. | R6 -0.3%, R12 42.9%, sigma 38.8%: MR6 -0.01, MR12 1.11, z 0.66, score 1.66 |
+| 29 | KPRMILL **(fresh entrant)** | K.P.R. Mill Ltd. | R6 24.9%, R12 11.8%, sigma 41.0%: MR6 0.61, MR12 0.29, z 0.65, score 1.65 |
+| 30 | ABCAPITAL | Aditya Birla Capital Ltd. | R6 14.5%, R12 16.1%, sigma 33.0%: MR6 0.44, MR12 0.49, z 0.64, score 1.64 |
+| 31 | MANKIND **(fresh entrant)** | Mankind Pharma Ltd. | R6 10.1%, R12 16.2%, sigma 28.7%: MR6 0.35, MR12 0.56, z 0.61, score 1.61 |
+| 32 | ASTERDM **(fresh entrant)** | Aster DM Quality Care Ltd. | R6 8.5%, R12 18.8%, sigma 30.1%: MR6 0.28, MR12 0.62, z 0.59, score 1.59 |
+| 33 | LGEINDIA **(fresh entrant)** | LG Electronics India Ltd. | R6 16.6%, R12 7.1%, sigma 29.5%: MR6 0.56, MR12 0.24, z 0.59, score 1.59 |
+| 34 | LICHSGFIN **(fresh entrant)** | LIC Housing Finance Ltd. | R6 13.7%, R12 10.4%, sigma 28.8%: MR6 0.47, MR12 0.36, z 0.59, score 1.59 |
+| 35 | IDFCFIRSTB **(fresh entrant)** | IDFC First Bank Ltd. | R6 19.7%, R12 6.6%, sigma 33.1%: MR6 0.60, MR12 0.20, z 0.59, score 1.59 |
+| 36 | UNOMINDA **(fresh entrant)** | UNO Minda Ltd. | R6 23.2%, R12 3.8%, sigma 35.0%: MR6 0.66, MR12 0.11, z 0.59, score 1.59 |
+| 37 | PIRAMALFIN **(fresh entrant)** | Piramal Finance Ltd. | R6 2.3%, R12 27.2%, sigma 32.8%: MR6 0.07, MR12 0.83, z 0.55, score 1.55 |
+| 38 | PRESTIGE **(fresh entrant)** | Prestige Estates Projects Ltd. | R6 23.2%, R12 0.6%, sigma 34.7%: MR6 0.67, MR12 0.02, z 0.53, score 1.53 |
+| 39 | UNITDSPR **(fresh entrant)** | United Spirits Ltd. | R6 16.4%, R12 1.8%, sigma 26.3%: MR6 0.62, MR12 0.07, z 0.53, score 1.53 |
+| 40 | OBEROIRLTY **(fresh entrant)** | Oberoi Realty Ltd. | R6 9.0%, R12 12.9%, sigma 28.1%: MR6 0.32, MR12 0.46, z 0.52, score 1.52 |
+| 41 | LLOYDSME | Lloyds Metals And Energy Ltd. | R6 -5.7%, R12 39.3%, sigma 36.5%: MR6 -0.16, MR12 1.08, z 0.52, score 1.52 |
+| 42 | PERSISTENT **(fresh entrant)** | Persistent Systems Ltd. | R6 20.9%, R12 -1.1%, sigma 34.8%: MR6 0.60, MR12 -0.03, z 0.45, score 1.45 |
+| 43 | BANKINDIA | Bank of India | R6 13.7%, R12 8.1%, sigma 34.7%: MR6 0.39, MR12 0.23, z 0.44, score 1.44 |
+| 44 | INDIANB | Indian Bank | R6 12.0%, R12 7.2%, sigma 33.0%: MR6 0.36, MR12 0.22, z 0.41, score 1.41 |
+| 45 | LTTS **(fresh entrant)** | L&T Technology Services Ltd. | R6 23.0%, R12 -4.9%, sigma 38.2%: MR6 0.60, MR12 -0.13, z 0.39, score 1.39 |
+| 46 | INDUSINDBK | IndusInd Bank Ltd. | R6 5.3%, R12 12.2%, sigma 31.3%: MR6 0.17, MR12 0.39, z 0.36, score 1.36 |
+| 47 | BLUESTARCO **(fresh entrant)** | Blue Star Ltd. | R6 12.3%, R12 1.1%, sigma 34.4%: MR6 0.36, MR12 0.03, z 0.29, score 1.29 |
+| 48 | NAUKRI **(fresh entrant)** | Info Edge (India) Ltd. | R6 19.3%, R12 -10.7%, sigma 31.3%: MR6 0.62, MR12 -0.34, z 0.27, score 1.27 |
+| 49 | GVT&D | GE Vernova T&D India Ltd. | R6 -18.5%, R12 45.6%, sigma 45.2%: MR6 -0.41, MR12 1.01, z 0.27, score 1.27 |
+| 50 | OFSS | Oracle Financial Services Software | R6 -2.9%, R12 19.3%, sigma 33.2%: MR6 -0.09, MR12 0.58, z 0.27, score 1.27 |
+
+## BSE Enhanced Value Index
+
+**Universe:** BSE LargeMidCap. **Eligibility:** average daily free-float market cap >= Rs 2,000 cr; annualised traded value (median of monthly medians of daily value x 250) >= Rs 1,000 cr; turnover ratio (annualised traded value / free-float cap) >= 20%; at most 5 non-trading days in 6 months. **Score:** B/P (book value / market cap), E/P (earnings / market cap) and S/P (sales / market cap), each winsorised at the 2.5th/97.5th percentile and z-scored; average z of the available ratios, clipped to [-4, 4]; value score = 1 + z if z > 0 else 1/(1 - z). **Select:** the 30 highest value scores (BSE Index Services, `BSE_Factor_Indices_Methodology.pdf`, August 2026 edition, "BSE Enhanced Value Index" and "Appendix A - Value Score").
+
+Data as of **2026-11-23**; 244 stocks eligible; 30 selected; 22 are also in BSE's current list.
+
+| Rank | Stock | Company | Why selected |
+|---|---|---|---|
+| 1 | TMPV | Tata Motors Passenger Vehicles Ltd | B/P 117.5%, E/P 86.6%, S/P 352%: z 3.47, score 4.47 |
+| 2 | IOC | Indian Oil Corporation Ltd. | B/P 107.2%, E/P 21.3%, S/P 383%: z 3.35, score 4.35 |
+| 3 | ONGC | Oil & Natural Gas Corporation Ltd. | B/P 132.6%, E/P 17.8%, S/P 217%: z 3.34, score 4.34 |
+| 4 | HINDPETRO | Hindustan Petroleum Corporation Lt | B/P 80.0%, E/P 22.0%, S/P 539%: z 3.02, score 4.02 |
+| 5 | BPCL | Bharat Petroleum Corporation Ltd. | B/P 75.6%, E/P 19.5%, S/P 344%: z 2.97, score 3.97 |
+| 6 | PFC | Power Finance Corporation Ltd. | B/P 124.2%, E/P 31.4%, S/P 108%: z 2.93, score 3.93 |
+| 7 | CENTRALBK | Central Bank of India | B/P 129.0%, E/P 15.0%, S/P 120%: z 2.69, score 3.69 |
+| 8 | RECLTD | REC Ltd. | B/P 109.5%, E/P 21.1%, S/P 77%: z 2.53, score 3.53 |
+| 9 | GICRE | General Insurance Corporation of I | B/P 120.4%, E/P 16.5%, S/P 91%: z 2.53, score 3.53 |
+| 10 | LICHSGFIN | LIC Housing Finance Ltd. | B/P 124.3%, E/P 16.8%, S/P 87%: z 2.51, score 3.51 |
+| 11 | BANKINDIA | Bank of India | B/P 124.3%, E/P 14.2%, S/P 104%: z 2.49, score 3.49 |
+| 12 | CANBK | Canara Bank | B/P 97.0%, E/P 16.2%, S/P 104%: z 2.40, score 3.40 |
+| 13 | BANKBARODA | Bank of Baroda | B/P 116.4%, E/P 14.1%, S/P 94%: z 2.36, score 3.36 |
+| 14 | SAIL | Steel Authority of India Ltd. | B/P 90.2%, E/P 5.0%, S/P 166%: z 2.01, score 3.01 |
+| 15 | LICI | Life Insurance Corporation of Indi | B/P 34.3%, E/P 11.2%, S/P 190%: z 1.83, score 2.83 |
+| 16 | HINDALCO | Hindalco Industries Ltd. | B/P 67.5%, E/P 6.6%, S/P 136%: z 1.60, score 2.60 |
+| 17 | PNB | Punjab National Bank | B/P 87.1%, E/P 10.7%, S/P 76%: z 1.57, score 2.57 |
+| 18 | UNIONBANK | Union Bank of India | B/P 84.0%, E/P 12.2%, S/P 67%: z 1.57, score 2.57 |
+| 19 | UCOBANK | UCO Bank | B/P 99.6%, E/P 8.0%, S/P 81%: z 1.55, score 2.55 |
+| 20 | GAIL | GAIL (India) Ltd. | B/P 73.0%, E/P 6.2%, S/P 116%: z 1.44, score 2.44 |
+| 21 | COALINDIA | Coal India Ltd. | B/P 50.6%, E/P 13.2%, S/P 72%: z 1.29, score 2.29 |
+| 22 | OIL | Oil India Ltd. | B/P 84.4%, E/P 11.0%, S/P 48%: z 1.29, score 2.29 |
+| 23 | UPL **(fresh entrant)** | UPL Ltd. | B/P 73.7%, E/P 4.7%, S/P 110%: z 1.27, score 2.27 |
+| 24 | NLCINDIA **(fresh entrant)** | NLC India Ltd. | B/P 68.3%, E/P 12.0%, S/P 56%: z 1.25, score 2.25 |
+| 25 | HUDCO **(fresh entrant)** | Housing & Urban Development Corpor | B/P 69.4%, E/P 12.7%, S/P 42%: z 1.19, score 2.19 |
+| 26 | NMDC **(fresh entrant)** | NMDC Ltd. | B/P 57.5%, E/P 12.6%, S/P 54%: z 1.15, score 2.15 |
+| 27 | APOLLOTYRE **(fresh entrant)** | Apollo Tyres Ltd. | B/P 62.6%, E/P 5.1%, S/P 107%: z 1.14, score 2.14 |
+| 28 | IDBI **(fresh entrant)** | IDBI Bank Ltd. | B/P 81.3%, E/P 11.0%, S/P 34%: z 1.11, score 2.11 |
+| 29 | TATASTEEL **(fresh entrant)** | Tata Steel Ltd. | B/P 50.2%, E/P 5.3%, S/P 114%: z 1.08, score 2.08 |
+| 30 | YESBANK **(fresh entrant)** | Yes Bank Ltd. | B/P 91.9%, E/P 6.3%, S/P 54%: z 1.07, score 2.07 |
